@@ -1,2 +1,1 @@
-document.getElementById('pd');
-console.log('pd');
+console.log('produits!');
